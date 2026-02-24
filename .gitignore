@@ -1,0 +1,4 @@
+node_modules
+static/logs-*
+storage/*
+!storage/.gitkeep
